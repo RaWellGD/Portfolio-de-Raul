@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portafolio de Raúl</title>
+<link rel="shortcut icon" href="/image/portafolio-ico.ico" type="image/x-icon">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="scrub-track"><div class="scrub-fill" id="scrubFill"></div></div>
+<div class="scrub-head" id="scrubHead"></div>
+
+<div class="bg-anim" aria-hidden="true">
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-grain"></div>
+</div>
+
+<header id="siteHeader">
+  <div class="logo"><span class="logo-dot"></span>RGN <span>·</span> EDITOR DE VÍDEO</div>
+  <nav>
+    <ul>
+      <li><a href="#about" class="nav-link" data-target="about">Sobre mí</a></li>
+      <li><a href="#services" class="nav-link" data-target="services">Servicios</a></li>
+      <li><a href="#work" class="nav-link" data-target="work">Proyectos</a></li>
+      <li><a href="#contact" class="nav-link" data-target="contact">Contacto</a></li>
+    </ul>
+  </nav>
+  <button class="burger" id="burgerBtn" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-panel" id="mobilePanel">
+  <span class="mono">MENÚ</span>
+  <a href="#about" class="mobile-link">Sobre mí</a>
+  <a href="#services" class="mobile-link">Servicios</a>
+  <a href="#work" class="mobile-link">Proyectos</a>
+  <a href="#contact" class="mobile-link">Contacto</a>
+</div>
+
+<section class="hero">
+  <div class="rec"><span class="rec-dot"></span> REC · GRABANDO NUEVOS PROYECTOS</div>
+  <h1>RAÚL<br>GONZÁLEZ<br><em>NORTES</em></h1>
+  <p class="role">Tus videos más profesionales y llamativos.</p>
+
+  <div class="hero-media">
+    <img src="/image/Logo-portafolio.png" alt="Raúl González Nortes">
+  </div>
+
+  <div class="hero-foot">
+    <span class="timecode mono" id="clock">00:00:00:00</span>
+    <span class="scroll-hint">Scroll para reproducir</span>
+  </div>
+</section>
+
+<section id="about">
+  <div class="eyebrow reveal">00:00:15:00 — SOBRE MÍ</div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>Hola, me llamo <strong><span class="highlight-animate in-view">Raúl González Nortes</span></strong>. Me encanta el mundillo de la edición de videos, y a parte de ser editor, me gusta mucho jugar a videojuegos, sobretodo Minecraft. Hace un tiempo hacía videos de otros juegos, los editaba yo mismo y tengo una pequeña base de edición de videos, pero quiero escalarlo y aprender más sobre ello.</p>
+      <p>Edito en <strong><span class="highlight-animate in-view">DaVinci Resolve</span></strong>, cuidando cada corte, cada transición y cada ajuste de color para que se vea lo más limpio posible.</p>
+      <p>Busco llevar a cabo mis primeros proyectos: contenido para redes, vídeos de presentación, resúmenes de eventos o piezas promocionales.</p>
+    </div>
+    <div class="tool-list reveal">
+      <div class="tool-row">
+        <div><span class="tool-name">DaVinci Resolve</span><br><span class="tool-tag">Montaje &amp; color</span></div>
+        <div class="bar"><span data-w="88"></span></div>
+      </div>
+      <div class="tool-row">
+        <div><span class="tool-name">Efectos</span><br><span class="tool-tag">Limpios &amp; Suaves</span></div>
+        <div class="bar"><span data-w="45"></span></div>
+      </div>
+      <div class="tool-row">
+        <div><span class="tool-name">Sonido &amp; ritmo</span><br><span class="tool-tag">Mezcla básica, sincronía</span></div>
+        <div class="bar"><span data-w="83"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="eyebrow reveal">00:00:32:00 — SERVICIOS</div>
+  <h2 class="section-title reveal">Lo que puedo hacer por tu vídeo</h2>
+  <div class="services-grid reveal">
+    <div class="service">
+      <span class="num">01</span>
+      <h3>Edición de contenido</h3>
+      <p>Corte, ritmo y estructura para vídeos de redes sociales, YouTube o presentaciones.</p>
+    </div>
+    <div class="service">
+      <span class="num">02</span>
+      <h3>Corrección de color</h3>
+      <p>Ajuste de tono y contraste para una imagen coherente de principio a fin.</p>
+    </div>
+    <div class="service">
+      <span class="num">03</span>
+      <h3>Efectos &amp; Animaciones</h3>
+      <p>Efectos y animaciones llamativas, limpias y ordenadas para una mayor atención del espectador.</p>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="eyebrow reveal">00:01:10:00 — PROYECTOS</div>
+  <h2 class="section-title reveal">Piezas de práctica, pensadas como si fueran encargos reales</h2>
+
+  <div class="project reveal">
+    <div class="project-meta">
+      <div class="project-index">PROYECTO 01</div>
+      <h3>Vídeo corto o reel</h3>
+      <p>Video corto dinámico de 30 segundos a 1 minuto en formato vertical: ganchos rápidos, subtítulos y música sincronizada.</p>
+      <div class="tags"><span class="tag">Subtítulos</span><span class="tag">Música</span><span class="tag">Dinámico</span></div>
+    </div>
+    <div class="thumb p1" tabindex="0" role="button" aria-label="Ver proyecto 1">
+      <div class="grade"></div>
+      <div class="wave" data-wave></div>
+  <!--<span class="tc mono">00:00:22:14</span>
+      <span class="duration mono">0:30</span>-->
+      <div class="play"><svg viewBox="0 0 24 24" fill="#1b1c1e"><path d="M8 5v14l11-7z"/></svg></div>
+    </div>
+  </div>
+
+  <div class="project reveal">
+    <div class="project-meta">
+      <div class="project-index">PROYECTO 02</div>
+      <h3>Vídeo largo</h3>
+      <p>Vídeo de más de 1 minuto en formato horizontal de un evento grabado con varias tomas: selección de mejores momentos, transiciones limpias, música sincronizada y corrección de color.</p>
+      <div class="tags"><span class="tag">Transiciones</span><span class="tag">Música</span><span class="tag">Color</span></div>
+    </div>
+    <div class="thumb p2" tabindex="0" role="button" aria-label="Ver proyecto 2">
+      <div class="grade"></div>
+      <div class="wave" data-wave></div>
+  <!--<span class="tc mono">00:01:48:02</span>
+      <span class="duration mono">2:15</span>-->
+      <div class="play"><svg viewBox="0 0 24 24" fill="#1b1c1e"><path d="M8 5v14l11-7z"/></svg></div>
+    </div>
+  </div>
+
+  <!--<div class="project reveal">
+    <div class="project-meta">
+      <div class="project-index">PROYECTO 03</div>
+      <h3>Vídeo promocional</h3>
+      <p>Pieza corta para presentar un producto o servicio: estructura clara de gancho, desarrollo y llamada a la acción, con grafismo mínimo.</p>
+      <div class="tags"><span class="tag">Promo</span><span class="tag">Grafismo</span><span class="tag">CTA</span></div>
+    </div>
+    <div class="thumb p3" tabindex="0" role="button" aria-label="Ver proyecto 3">
+      <div class="grade"></div>
+      <div class="wave" data-wave></div>
+  <!--<span class="tc mono">00:00:41:09</span>
+      <span class="duration mono">0:45</span>
+      <div class="play"><svg viewBox="0 0 24 24" fill="#1b1c1e"><path d="M8 5v14l11-7z"/></svg></div>
+    </div>
+  </div>-->
+
+  <p class="note reveal">Estos proyectos son piezas de práctica que muestran cómo trabajo el ritmo, el color y la estructura. ¡Sé de los primeros en ayudarme a practicar!</p>
+</section>
+
+<section id="process">
+  <div class="eyebrow reveal">00:02:05:00 — FORMA DE TRABAJAR</div>
+  <h2 class="section-title reveal">Del material en bruto al vídeo final</h2>
+  <div class="steps reveal">
+
+    <svg width="100%" height="20">
+      <path class="flowing-line" d="M 0 10 H 2300" />
+    </svg>
+
+    <div class="step">
+      <div class="tc mono">00:00</div>
+      <div><h4>Briefing</h4><p>Definimos el objetivo del vídeo, el estilo visual como la paleta de colores, la iluminación y contraste, los ángulos de cámara, la tipografía y las plataformas donde se publicará.</p></div>
+    </div>
+    
+    <svg width="100%" height="20">
+      <path class="flowing-line" d="M 0 10 H 2300" />
+    </svg>
+
+    <div class="step">
+      <div class="tc mono">01:00</div>
+      <div><h4>Primer corte</h4><p>Es la estructura básica del proyecto donde encajamos todas las escenas para validar la historia antes de pasar al diseño de sonido y color.</p></div>
+    </div>
+
+    <svg width="100%" height="20">
+      <path class="flowing-line" d="M 0 10 H 2300" />
+    </svg>
+
+    <div class="step">
+      <div class="tc mono">02:00</div>
+      <div><h4>Color y sonido</h4><p>Corrección de colores, mezcla y sincronización de audio y retoques finales para un acabado profesional.</p></div>
+    </div>
+
+    <svg width="100%" height="20">
+      <path class="flowing-line" d="M 0 10 H 2300" />
+    </svg>
+    
+    <div class="step">
+      <div class="tc mono">03:00</div>
+      <div><h4>Entrega</h4><p>Revisión final conjunta, aplicación de ajustes y exportación en los formatos que necesites.</p></div>
+    </div>
+
+    <svg width="100%" height="20">
+      <path class="flowing-line" d="M 0 10 H 2300" />
+    </svg>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="eyebrow reveal">00:03:00:00 — CONTACTO</div>
+  <h2 class="contact-title reveal">¿Tienes un vídeo que <em>necesita edición</em>?</h2>
+  <p class="contact-sub reveal">¿Tienes algún video por editar? ¡Contáctame y hablémos!</p>
+  <a class="cta reveal" href="mailto:raulgonzaleznortes232@gmail.com">
+    ESCRIBIR UN CORREO
+    <svg viewBox="0 0 24 24" fill="none" stroke="#0c0d0f" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
+</section>
+
+<footer>
+  <span>© 2026 Raúl González Nortes</span>
+  <span>Editado en DaVinci Resolve</span>
+  <span><a href="#work" class="pro-foot">Proyectos</a></span>
+  <span><a class="pro-foot" href="mailto:raulgonzaleznortes232@gmail.com">Contacto</a></span>
+</footer>
+
+<script>
+  // Scroll scrubber
+  const fill = document.getElementById('scrubFill');
+  const head = document.getElementById('scrubHead');
+  function updateScrub(){
+    const h = document.documentElement;
+    const pct = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+    fill.style.width = pct + '%';
+    head.style.left = pct + '%';
+  }
+  document.addEventListener('scroll', updateScrub);
+  updateScrub();
+
+  // Hero running timecode
+  let frame = 0;
+  const clock = document.getElementById('clock');
+  function pad(n){ return n.toString().padStart(2,'0'); }
+  setInterval(() => {
+    frame++;
+    const ff = frame % 25;
+    const totalSec = Math.floor(frame/25);
+    const ss = totalSec % 60;
+    const mm = Math.floor(totalSec/60) % 60;
+    const hh = Math.floor(totalSec/3600);
+    clock.textContent = `${pad(hh)}:${pad(mm)}:${pad(ss)}:${pad(ff)}`;
+  }, 40);
+
+  // Header: fondo al hacer scroll
+  const header = document.getElementById('siteHeader');
+  function updateHeaderState(){
+    if(window.scrollY > 40){ header.classList.add('scrolled'); }
+    else{ header.classList.remove('scrolled'); }
+  }
+  document.addEventListener('scroll', updateHeaderState);
+  updateHeaderState();
+
+  // Menú móvil
+  const burger = document.getElementById('burgerBtn');
+  const panel = document.getElementById('mobilePanel');
+  function closeMenu(){
+    burger.classList.remove('open');
+    panel.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+  }
+  burger.addEventListener('click', () => {
+    const isOpen = panel.classList.toggle('open');
+    burger.classList.toggle('open', isOpen);
+    burger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  panel.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+
+  // Enlace activo según la sección visible
+  const navLinks = document.querySelectorAll('.nav-link');
+  const trackedSections = document.querySelectorAll('section[id]');
+  const navIo = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        navLinks.forEach(l => l.classList.toggle('active', l.dataset.target === entry.target.id));
+      }
+    });
+  }, { rootMargin:'-45% 0px -45% 0px' });
+  trackedSections.forEach(s => navIo.observe(s));
+
+  // Reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); } });
+  }, { threshold:0.15 });
+  revealEls.forEach(el => io.observe(el));
+
+  // Tool bars fill on view
+  const bars = document.querySelectorAll('.bar span');
+  const barIo = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if(e.isIntersecting){
+        const s = e.target;
+        s.style.width = s.dataset.w + '%';
+      }
+    });
+  }, { threshold:0.4 });
+  bars.forEach(b => barIo.observe(b));
+
+  // Fake waveform bars
+  document.querySelectorAll('[data-wave]').forEach(w => {
+    let html = '';
+    for(let i=0;i<40;i++){
+      const h = 20 + Math.random()*80;
+      html += `<i style="height:${h}%"></i>`;
+    }
+    w.innerHTML = html;
+  });
+</script>
+
+</body>
+</html>
